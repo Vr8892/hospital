@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Welcome to Our Hospital</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#doctors">Our Doctors</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>We are committed to providing the best healthcare services to our community. Our hospital is equipped with state-of-the-art facilities and a dedicated team of professionals.</p>
+            <img src="placeholder-about.jpg" alt="About Us" class="responsive-image">
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="placeholder-service1.jpg" alt="General Checkups">
+                    <h3>General Checkups</h3>
+                    <p>Regular health checkups to ensure your well-being.</p>
+                </div>
+                <div class="card">
+                    <img src="placeholder-service2.jpg" alt="Emergency Care">
+                    <h3>Emergency Care</h3>
+                    <p>24/7 emergency services for critical situations.</p>
+                </div>
+                <div class="card">
+                    <img src="placeholder-service3.jpg" alt="Specialist Consultations">
+                    <h3>Specialist Consultations</h3>
+                    <p>Expert advice from top medical specialists.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors" class="section">
+        <div class="container">
+            <h2>Meet Our Doctors</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="placeholder-doctor1.jpg" alt="Dr. Jane Smith">
+                    <h3>Dr. Jane Smith</h3>
+                    <p>Cardiologist</p>
+                </div>
+                <div class="card">
+                    <img src="placeholder-doctor2.jpg" alt="Dr. John Doe">
+                    <h3>Dr. John Doe</h3>
+                    <p>Neurologist</p>
+                </div>
+                <div class="card">
+                    <img src="placeholder-doctor3.jpg" alt="Dr. Emily White">
+                    <h3>Dr. Emily White</h3>
+                    <p>Pediatrician</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2>What Our Patients Say</h2>
+            <div class="grid">
+                <div class="testimonial">
+                    <p>"The doctors and staff were incredibly kind and professional. I felt well cared for."</p>
+                    <h4>- Sarah L.</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"Excellent facilities and top-notch care. Highly recommend this hospital!"</p>
+                    <h4>- Michael B.</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"I received the best treatment and support during my recovery. Thank you!"</p>
+                    <h4>- Emily R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Our Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
